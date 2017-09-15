@@ -46,11 +46,11 @@ Further [[images/image16.png]]  is a value that represents the genetic superiori
 
 [[images/image17.png]]
 
-To predict the genetic value of an individual given a estimated index value I , from the regression equation, hence we can derive a similar equation where:
+To predict the genetic value of an individual given a estimated index value _I_ , from the regression equation, hence we can derive a similar equation where:
 
 [[images/image18.png]]  and  [[images/image19.png]]        is the slope
 
-Following the formula for S above then:
+Following the formula for _S_ above then:
 
 [[images/image20.png]]
 
@@ -58,7 +58,7 @@ Where the intensity of selection [[images/image21.png]] is:
 
 [[images/image22.png]]      [[images/image23.png]]       [[images/image24.png]]
 
-### We can define __S__ for each trait as
+### We can define _S_ for each trait as
 
 [[images/image25.png]] 
 
@@ -89,11 +89,11 @@ R selection response B. Walsh and M. Lynch chapter 24
 
 [[images/image34.png]]  
 
-Heritability of __I__
+Heritability of _I_
 
 [[images/image35.png]] 
 
-phenotypic variance of I [[images/image36.png]]		
+phenotypic variance of = [[images/image36.png]]		
 
  	 	 						
 additive genetic variance  = [[images/image37.png]]
@@ -103,8 +103,8 @@ Response
 
 [[images/image38.png]] 
  
-[[images/image39.png]] 
+= [[images/image39.png]] 
 
-[[images/image40.png]]
+= [[images/image40.png]]
 
 
