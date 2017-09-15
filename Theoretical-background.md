@@ -1,4 +1,5 @@
-Welcome to the simulation wiki!
+_Welcome to the simulation wiki!_
+
 Documentation Selection Index module
 
 # selection index
