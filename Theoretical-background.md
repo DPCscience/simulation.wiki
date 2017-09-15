@@ -109,3 +109,7 @@ Response
 = [[images/image40.png]]
 
 
+References
+
+Optimizing animal genetic improvement, Wilton and Quinton et al
+Theory of index selection Draft Version 4 August 1997,  Dec. 2000, B. Walsh and M. Lynch Chapters 23 and 24
